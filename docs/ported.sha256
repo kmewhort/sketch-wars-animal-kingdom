@@ -1,0 +1,5 @@
+1d19afde12006937e9591c70d434b9e6f10b508130996b5372161828df85972a  web/src/core/animate-core.ts
+cefb6fbcae9fb2b0f79d8af6d250ae1a3c2d9164b7c4898f8623c21aee974c81  web/src/render/textured-tri.ts
+ed7fba6e27507008d5448b29fe84fa3e4a62587896acb9f18c9dd0ae40a52e40  web/tests/animate.test.ts
+036d70957ec7ffba1037c071473dda55b830e1467410451c9e9b0f91fdb407e1  services/sketchnet/model.py
+baa59af0d97b7ae1db07f96798f2230d0a0b4ebc40303c0812d7bfad2549dafd  services/sketchnet/tokenize_core.py

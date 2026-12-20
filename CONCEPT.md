@@ -10,13 +10,13 @@ Animal Kingdom is the first Sketch Wars setting.
 
 The flagship mode is a continuous, real-time contest. A shared screen has a drawing pad at each end and an oblique 2D battlefield between them. Both players draw at their own pace. Several fights can unfold at once.
 
-Start playtesting with five lives per side, three active animals per player and room for one more sketch in progress. Aim for matches of three to five minutes. These numbers are tuning targets.
+Start playtesting with three lives per side, three active animals per player and room for one more sketch in progress. Aim for matches of three to five minutes. These numbers are tuning targets.
 
-1. **Sketch.** A brief pause previews the animal’s name, recognition and detail meters, projected health and strength, and any habitat bonus. Keep drawing to refine it. If the guess is wrong, inspect alternatives or undo a stroke. A pause never launches the animal.
+1. **Sketch.** A brief pause previews the animal’s name, recognition and detail meters, projected health and strength, and any habitat bonus. Keep drawing to refine it. If the guess is wrong, refine the drawing, undo or redraw. Players cannot select a species or override the prediction. A pause never launches the animal.
 2. **Deploy.** Tap Deploy to send the creature straight ahead, or drag it to an entry point along the edge of the field. The drawing peels off the pad and the pad clears. With three creatures already out, keep refining the next one until a slot opens.
 3. **Advance.** Three loosely defined lanes guide movement and targeting. Animals meet approaching enemies, stop to fight and can move sideways to help nearby allies. Keep the paths visually open. A player who sends a runner down an empty flank should be able to predict whether it will stay there.
 4. **Fight.** Combat runs automatically while players draw. Survivors keep their remaining health and resume advancing or join another fight. Reinforcements can turn a losing encounter around.
-5. **Breach.** Reaching the opposing edge costs the defender one life and retires the attacker. Everyone else keeps moving. The first player to lose all five lives loses the match.
+5. **Breach.** Reaching the opposing edge costs the defender one life and retires the attacker. Everyone else keeps moving. The first player to lose all three lives loses the match.
 
 The front line emerges from where animals meet. A player can be defending at the top of the screen while breaking through at the bottom.
 
@@ -56,7 +56,7 @@ A quick sketch buys time. A carefully drawn creature should last longer. The thr
 
 Combine two signals in the first experiment.
 
-- **Recognizability.** Use recognition confidence as a proxy for clarity. Calibrate it by species against real player drawings so an unusual pose or a difficult animal isn’t systematically penalized. Choosing a suggested label should never set confidence to 100%.
+- **Recognizability.** Use recognition confidence as a proxy for clarity. Calibrate it by species against real player drawings so an unusual pose or a difficult animal isn’t systematically penalized. Only a supported, confident guess unlocks deployment.
 - **Meaningful detail.** Start with distinct contours, internal features and the distribution of marks. Reward details that preserve a coherent reading of the animal. Discount repeated hatching in one spot, retracing and splitting one line into many strokes. Compare this with a simple stroke-count baseline.
 
 Show both signals as players draw. Smooth transient changes so a half-finished ear doesn’t make the projected stats flicker. Lock the stats on deployment. Test whether players can tell how to improve a sketch and whether the strongest strategy still involves drawing a recognizable animal.

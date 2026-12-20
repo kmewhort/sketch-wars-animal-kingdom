@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sketch Wars · Animal Kingdom</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<main id="app">
+<canvas id="land" width="1680" height="1064"></canvas>
+<section id="home">
+<header><button id="guide">Field guide</button><div><button id="lab">Art lab</button> <button id="options">Settings</button></div></header>
+<div id="cover">
+<div class="logo"><span>Sketch</span> <span>Wars</span></div>
+<div class="ribbon">Animal Kingdom</div>
+<p>Draw your animals. Defend your side.</p>
+<button class="primary" id="battle">Play Battle <small>2 players</small></button>
+<div class="row"><button id="solo">Expedition <small>Solo</small></button><button id="duel">Duel <small>Timed</small></button></div>
+<button id="phones">Play with phones</button>
+</div>
+<canvas id="parade" width="1440" height="800"></canvas>
+<footer><button id="how">How to play</button><button id="habitat"></button></footer>
+</section>
+<section id="match" hidden>
+<header><button id="pause" aria-label="Pause" title="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14 M16 5v14" stroke-width="4"/></svg></button><b id="clock"></b><button id="lookup" aria-label="Field guide" title="Field guide"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg></button></header>
+<div id="board"><aside id="left"></aside><div id="arena"><canvas id="field" width="1000" height="820"></canvas><div id="notice"></div></div><aside id="right"></aside></div>
+</section>
+<dialog id="dialog"><div id="sheet"></div></dialog>
+</main>
+<script type="module" src="/web/src/main.ts"></script>
+</body>
+</html>
